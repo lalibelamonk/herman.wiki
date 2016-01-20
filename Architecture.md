@@ -17,5 +17,5 @@ Object
                  |
                  +-------+Enemies(Sp-cide)
 
-Ok, so maybe I did not to make that. Its really simple stuff. Maybe this will be expanded later. Whatevs. 
+Ok, so maybe I did not to make that. Its really simple stuff. Maybe this will be expanded later. Whatevs. Also, click edit to read this since github truncates lots of whitespace apparently
 
