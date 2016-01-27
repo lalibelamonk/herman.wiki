@@ -1,5 +1,9 @@
 The main development goal of this project is simplicity and elegance. I want a fun game, but I want the structure to be simple and flexible. I am sure that there are things that I need to change as I learn more about the Unity API.
 
+*Object
+---*StableObject
+---|---*Wall
+---|---*HangingThing
 Object
    +------+StableObject
    |             +
