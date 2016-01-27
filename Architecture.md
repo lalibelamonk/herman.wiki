@@ -2,6 +2,7 @@ The main development goal of this project is simplicity and elegance. I want a f
 
 Object
 *    StableObject
++        Wall
 *    MovingObject
 
 Object
